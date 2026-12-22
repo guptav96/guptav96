@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Vivek Gupta 👋
 
-<!--
-**guptav96/guptav96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer** working on large-scale, real-time backend platforms — the kind where correctness, latency, and reliability are the product.
 
-Here are some ideas to get you started:
+## About
+- 🏢 Senior Software Engineer, Fraud Platform @ **Walmart Global Tech** — real-time decisioning systems at scale
+- 🎓 M.S. in Computer Science (Machine Learning) — **Purdue University**; B.Tech — **IIT Roorkee**
+- 🔬 Published research in reinforcement learning (IEEE Robotics and Automation Letters) and co-inventor on a U.S. patent
+- 🌱 Interested in distributed systems, ML platforms, AI infrastructure, and risk/fraud systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+**Languages:** Java, Python, C++, TypeScript, SQL
+**Systems:** Kafka, distributed microservices, event-driven architecture, REST APIs
+**Data & Cloud:** GCP, AWS, Cassandra, Spanner, MongoDB, BigQuery, Redis, Elasticsearch
+**Ops:** Kubernetes, Docker, CI/CD, Grafana, Prometheus
+
+## Previously
+Adobe (platform engineering) · Medtronic (safety-critical C++ systems) · Purdue NASIC research (large-scale data analytics)
+
+## Connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/guptav96)
+- 📫 gupta96v@gmail.com
